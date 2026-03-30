@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff;
+  color: #000;
+}
+
+
+.navbar {
+  background: #012169;
+  font-size: 20px;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand img {
+  max-height: 80px;
+  margin: 0 0 2px;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand img {
+    max-height: 70px;
+  }
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #F0BA22 !important;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none; 
+}
+
+.navbar-collapse {
+  justify-content: flex-end; 
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0; 
+}
+
+.navbar-nav .nav-link {
+  margin: 0;
+  padding: 0.5rem 0; 
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    flex-direction: row; 
+    gap: 25px; 
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0;   
+    padding: 0;  
+  }
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 8%;
+  gap: 50px;
+  min-height: 90vh; 
+  box-sizing: border-box;
+}
+
+.content img {
+  width: 55%;       
+  max-width: 700px;    
+  border-radius: 8px;
+  display: block;
+}
+
+.text-section {
+  width: 80%;        
+  max-width: 1000px;    
+}
+
+.text-section h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  font-family: 'Playfair Display', serif;
+}
+
+.text-section h3 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-family: 'Merriweather', serif;
+}
+
+.text-section p {
+  line-height: 1.7;  
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-family: 'Merriweather', serif;
+}
+
+
+.shop-btn {
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #012169;
+  transition: 0.3s;
+}
+
+
+.yellow-bg .shop-btn {
+  background: #EAD8B1;
+}
+.yellow-bg .shop-btn:hover {
+  background: #d6c4a1;
+}
+
+.white-bg .shop-btn {
+  background: #F0BA22; 
+}
+.white-bg .shop-btn:hover {
+  background: #d9a91f;
+}
+
+
+.yellow-bg { background: #F0BA22; }
+.white-bg { background: #EAD8B1; } 
+.reverse { flex-direction: row-reverse; }
+
+
+
+  .page-footer {
+     background: #012169;
+    padding: 20px;
+    font-family: "Libre Baskerville", serif;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    clear: both;
+    position: relative;
+    font-size: 15px;
+  }
+  
+  .footer-copyright {
+    color: white;
+    text-align: center;
+    width: 100%;
+    
+    font-weight: bold;
+  }
+  
+  
+  
+  #footerlinks a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 1000px;
+    
+  }
+
+  #footerlinks h6 {
+  margin-bottom: 20px; 
+}
+
+  
+  #footerlinks a:hover {
+    color: #F0BA22;
+    font-weight: bold;
+  }
+  
+  .footermiddle {
+    text-align: center;
+  
+  }
+  
+  .footermiddle h6 {
+    margin: 5px 0;
+    font-size: 18px;
+
+  }
+  
+  
+  .contactus {
+    text-align: center;
+    padding-left: 20px; 
+    margin-right: auto; 
+    font-weight: bold;
+    
+  }
+  .footermiddle h6{
+    font-weight: bold;
+    
+  }
+  .contactus h6{
+    font-weight: bold;
+    font-size: 18px;
+
+  }
+  
+  .containerfooter {
+    padding: 20px;
+    margin-left: 12px;
+  }
+  
+  @media (max-width: 768px) {
+  
+    .footer-copyright {
+        font-size: 14px;
+    }
+  }
+  
+  .email-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  #email {
+    width: 100%;
+    background-color: #fafafa;
+    font-family: 'Lato', sans-serif;
+    border: none;
+    border-bottom: 2px solid #6B4D1E;
+    border-radius: 0;
+    color: #6B4D1E;
+    font-weight: bold;
+    outline: none;
+  }
+  
+  #email::placeholder {
+    color: #6B4D1E;
+    
+    font-weight: bold;
+  }
+  
+  .email-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: -30px;
+    padding-bottom: 3px;
+  }
+  
+  .socials {
+    display: flex; 
+    gap: 10px; 
+    justify-content: center; 
+    margin-top: 10px;
+  }
+  
+  .socials-icon {
+    width: 30px; 
+    height: 30px;
+    cursor: pointer; 
+    object-fit: contain;
+    display: block; 
+  }
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .reverse { flex-direction: column; }
+  .content img,
+  .text-section {
+    width: 100%;
+    max-width: 100%;
+  }
+  .footer-copyright { font-size: 14px; }
+}
+@media (max-width: 768px) {
+  .text-section h2 { font-size: 28px; }
+  .text-section h3 { font-size: 22px; }
+  .text-section p { font-size: 16px; }
+}

@@ -1,0 +1,482 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+body {
+    margin: 0;
+    background-color: black;
+    font-family: 'EB Garamond', serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: #002168;
+}
+
+.site-header {
+    background-color: #002168;
+    color: #F3D239;
+    padding: 15px 0;
+}
+.navbar {
+  background: #012169;
+  font-size: 20px;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand img {
+  max-height: 80px;
+  margin: 0 0 2px;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand img {
+    max-height: 70px;
+  }
+}
+.navbar-dark .navbar-nav .nav-link {
+  color: #F0BA22 !important;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none; 
+}
+
+.navbar-collapse {
+  justify-content: flex-end; 
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0; 
+}
+
+.navbar-nav .nav-link {
+  margin: 0;
+  padding: 0.5rem 0; 
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    flex-direction: row; 
+    gap: 25px; 
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0;   
+    padding: 0;  
+  }
+}
+.profileheader {
+    text-align: center;
+    font-family: "Libre Baskerville", serif;
+    color: #6B4D1E;
+    background-color: #F0BA22;
+    padding: 20px;
+  }
+
+.account-section {
+    padding: 40px 100px;
+    background-color: #ECDDB4;
+}
+
+.account-section h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #1b1b1b;
+    font-family: 'Playfair Display', serif;
+}
+
+.account-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "credit orders"
+        "info orders";
+    gap: 40px;
+}
+
+.store-credit, .orders, .personal-info {
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.store-credit:hover,
+.orders:hover,
+.personal-info:hover {
+    transform: translateY(-4px);
+    box-shadow: 4px 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.store-credit {
+    grid-area: credit;
+}
+
+.store-credit p {
+    font-weight: 600;
+    color: #855a00;
+    font-size: 16px;
+}
+
+.store-credit h2 {
+    color: #855a00;
+    margin-top: 5px;
+    font-size: 28px;
+    font-family: 'Playfair Display', serif;
+}
+
+.orders {
+    grid-area: orders;
+    min-height: 380px;
+}
+
+.orders h4 {
+    font-family: 'Playfair Display', serif;
+    color: #855a00;
+    font-size: 18px;
+}
+
+.personal-info {
+    grid-area: info;
+}
+
+.personal-info h4 {
+    font-family: 'Playfair Display', serif;
+    color: #855a00;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.personal-info label {
+    font-weight: 500;
+    font-size: 15px;
+    color: #855a00;
+}
+
+.personal-info form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.personal-info input {
+    border: none;
+    border-bottom: 1.5px solid #855a00;
+    padding: 6px 0;
+    background: transparent;
+    color: #1b1b1b;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.personal-info input:focus {
+    border-color: #002168;
+}
+
+.page-footer {
+    background: #012169;
+    padding: 20px;
+    font-family: "Libre Baskerville", serif;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: white;
+    font-weight: 400;
+    clear: both;
+    position: relative;
+    font-size: 15px;
+  }
+  
+  .footer-copyright {
+    color: white;
+    text-align: center;
+    width: 100%;
+    font-family: "Libre Baskerville", serif;
+  }
+  
+  
+  
+  #footerlinks a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    
+  }
+  
+  #footerlinks a:hover {
+    color: #FFD700;
+    font-weight: bold;
+  }
+  
+  .footermiddle {
+    text-align: center;
+  
+  }
+  
+  .footermiddle h6 {
+    margin: 5px 0;
+    font-size: 18px;
+
+  }
+  
+  #var {
+    color: #000000;
+  }
+  
+  #var a:hover {
+    color: #FFD700;
+    font-weight: bold;
+  }
+
+  .contactus {
+    text-align: center;
+    padding-left: 20px; 
+    margin-right: auto; 
+    font-weight: bold;
+    
+  }
+  .footermiddle h6{
+    font-weight: bold;
+    
+  }
+  .contactus h6{
+    font-weight: bold;
+    font-size: 18px;
+
+  }
+  
+  .containerfooter {
+    padding: 20px;
+    margin-left: 12px;
+  }
+  
+  .email-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  #email {
+    width: 100%;
+    font-family: 'Lato', sans-serif;
+    border: none;
+    border-bottom: 2px solid #ffffff;
+    border-radius: 0;
+     font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    outline: none;
+  }
+  
+  #email::placeholder {
+    color: #000000;
+    font-weight: 400;
+  }
+  
+  .email-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: -30px;
+    padding-bottom: 3px;
+  }
+  
+  .socials {
+    display: flex; 
+    gap: 10px; 
+    justify-content: center; 
+    margin-top: 10px;
+  }
+  
+  .socials-icon {
+    width: 30px; 
+    height: 30px;
+    cursor: pointer; 
+    object-fit: contain;
+    display: block; 
+  }
+
+@media (max-width: 900px) {
+    .gunita-footer {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 25px;
+        padding: 40px 20px;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+}
+
+.orders table th {
+    background-color: #f0ba22;
+    color: #012169;
+}
+.orders table td {
+    vertical-align: middle;
+}
+.orders h4 {
+    font-family: "Libre Baskerville", serif;
+    color: #012169;
+    border-bottom: 2px solid #f0ba22;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+    .table {
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table tbody td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.table td:last-child {
+  white-space: nowrap;
+  width: 180px; 
+}
+
+.table td small, .table td span {
+  display: block;
+}
+.table thead th {
+  background-color: #012169;
+  color: #f0ba22;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+  text-align: center;
+  vertical-align: middle;
+}
+.table .badge {
+  font-size: 0.90rem;      
+  padding: 6px 14px;      
+  border-radius: 8px;     
+  font-weight: 600;        
+}
+/* Responsive Layout for My Account Page */
+@media (max-width: 1200px) {
+  .account-section {
+    padding: 40px 50px;
+  }
+}
+
+@media (max-width: 992px) {
+  .account-content {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "credit"
+      "info"
+      "orders";
+    gap: 20px;
+  }
+
+  .orders {
+    min-height: auto;
+  }
+
+  .orders table {
+    font-size: 14px;
+  }
+
+  .personal-info form input {
+    font-size: 14px;
+  }
+
+  .profileheader h1 {
+    font-size: 28px;
+  }
+
+  .store-credit h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .account-section {
+    padding: 20px;
+  }
+
+  h3 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .orders h4,
+  .personal-info h4 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .orders table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .personal-info form input {
+    font-size: 13px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .profileheader {
+    padding: 10px;
+  }
+
+  .profileheader h1 {
+    font-size: 22px;
+  }
+
+  .account-section {
+    padding: 15px;
+  }
+
+  .store-credit h2 {
+    font-size: 20px;
+  }
+
+  .personal-info input {
+    font-size: 13px;
+  }
+
+  .orders table th, .orders table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,583 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+
+  padding: 0;
+  margin: 0;
+  background: #f8f4e3;
+}
+
+
+.navbar {
+  background: #012169;
+  font-size: 20px;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand img {
+  max-height: 80px;
+  margin: 0 0 2px;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand img {
+    max-height: 70px;
+  }
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #F0BA22 !important;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none; 
+}
+
+.navbar-collapse {
+  justify-content: flex-end; 
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0; 
+}
+
+.navbar-nav .nav-link {
+  margin: 0;
+  padding: 0.5rem 0; 
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    flex-direction: row; 
+    gap: 25px; 
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0;   
+    padding: 0;  
+  }
+}
+
+.overlay {
+    position: absolute;
+    min-height: 100%;
+    min-width: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+.web-info-header-container {
+    width: 100%;
+    background: #EAD8B1;
+    color: #6B4D1E;
+    height: 40px;
+}
+.web-info-header-container p
+{
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+}
+
+.carousel-indicators{
+  opacity: 0%;
+}
+.carousel-control-next-icon{
+  opacity: 0%;
+}
+.carousel-control-prev-icon{
+  opacity: 0%;
+}
+
+.carousel-inner img {
+  width: 100%;          
+  height: auto;         
+  max-height: 80vh;     
+  object-fit: cover;    
+  display: block;
+}
+
+.floating-cart {
+  position: fixed;
+  right: 37px;
+  bottom: 80px;
+  border: 0px;
+  background: rgba(0,0,0,0);
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 1000;
+  letter-spacing: 1.2px;
+  text-decoration: none !important;
+}
+.floating-cart img{
+  width: 100px;
+  height: 100px;
+}
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 60%;
+  transform: translate(-15%, -50%);
+  text-align: center;
+  width: 100%;
+}
+
+.homepagecartxt {
+  font-size: 70px;
+  font-weight: bold;
+  font-family: "Montserrat", sans-serif;;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  margin: 0;
+}
+
+.btn-warning {
+  background-color: #ffcc00;
+  color: #333;
+  font-weight: bold;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-warning:hover {
+  background-color: #ffb700;
+  color: #000;
+}
+
+
+.our {
+  background-color: #3B7A57;  
+  opacity: 0.9;
+  padding: 5% 0;
+}
+
+.our-title {
+  color: #F8F4E3;
+  text-shadow: 2px 5px 5px #6B4D1E;
+  font-weight: bold;
+  font-family: "Libre Baskerville", serif;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+#prods {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  margin-bottom: 30px; 
+}
+
+.allprod {
+  padding: 20px;
+  background-color: #EAD8B1;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 12px;
+  transition: 0.3s;
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.allprod:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+#prods img {
+  width: 100%;
+  max-width: 280px;
+  height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.product-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #012169;
+  font-family: "Libre Baskerville", serif;
+  margin-top: 15px;
+}
+
+ .our-title {
+  color: #F8F4E3;
+  font-weight: bold;
+  font-family: "Libre Baskerville", serif;
+  font-style: normal;
+  font-size: 45px;
+ }
+
+.product-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #012169;
+    font-family: "Libre Baskerville", serif;
+    margin-left: 2px;
+    margin-top: 10px;
+}
+
+.values {
+  background-color: #EAD8B1;  
+  padding-top: 5%;
+  padding-bottom: 4%;
+}
+
+.core-name {
+  color: black;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 28px; 
+  margin-top: 20px;
+}
+
+.core-desc {
+  color: black;
+  font-family: "Lato", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 10px;
+  text-align: justify;
+}
+
+.allcore {
+  max-width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+.values-title {
+  color: #6B4D1E;
+  font-size: 40px;
+  text-shadow: 0 0 2px #2b2828;
+  font-weight: bold;
+  font-family: "Libre Baskerville", serif;
+}
+
+#core {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  margin-bottom: 30px;
+}
+
+#core img {
+  height: 150px;
+  width: auto;
+  border-radius: 10px;
+}
+
+.core-pic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+@media (max-width: 991px) {
+  .allcore {
+    margin: 0 auto;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 576px) {
+  .allcore {
+    padding: 15px;
+    margin: 0 auto;
+    max-width: 100%;  
+  }
+
+  .core-pic img {
+    max-width: 80%;  
+  }
+}
+
+.learn-more{
+  background-color: #C2243E;  
+}
+#learn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  
+}
+.learn-row{
+  margin: 0;
+  padding-top: 10%;
+  padding-bottom: 6%;
+}
+.learn-desc{
+  width: 85%;
+  text-align: center;
+  color: white;
+  font-size: 25px;
+  font-weight: 400;
+  font-family: "Libre Baskerville", serif;
+  margin-bottom: 30px;
+}
+
+.learn-btn {
+  border: 0px;
+  border-radius: 16px;
+  padding: 15px 35px;
+  background: #FFD700;
+  cursor: pointer;
+  font-size: 25px;
+  color: #012169;
+  letter-spacing: 1.2px;
+  font-weight: 400;
+  font-family: "Libre Baskerville", serif;
+}
+.btn-learn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  margin-top: 25px;
+}
+.text-center {
+  text-align: center !important;
+}
+
+
+#companyname {
+  letter-spacing: 4px;
+}
+ 
+  .white {
+    color: white;
+    
+  }
+  .white:hover
+  {
+    color: #7696b4;
+      text-decoration: none;
+      
+  }
+
+.page-footer {
+    background: #012169;
+    padding: 20px;
+    font-family: "Libre Baskerville", serif;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: white;
+    font-weight: 400;
+    clear: both;
+    position: relative;
+    font-size: 15px;
+  }
+  
+  .footer-copyright {
+    color: white;
+    text-align: center;
+    width: 100%;
+    font-family: "Libre Baskerville", serif;
+  }
+  
+  
+  
+  #footerlinks a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+    
+  }
+  
+  #footerlinks a:hover {
+    color: #FFD700;
+    font-weight: bold;
+  }
+  
+  .footermiddle {
+    text-align: center;
+  
+  }
+  
+  .footermiddle h6 {
+    margin: 5px 0;
+    font-size: 18px;
+
+  }
+  
+  #var {
+    color: #000000;
+  }
+  
+  #var a:hover {
+    color: #FFD700;
+    font-weight: bold;
+  }
+
+  .contactus {
+    text-align: center;
+    padding-left: 20px; 
+    margin-right: auto; 
+    font-weight: bold;
+    
+  }
+  .footermiddle h6{
+    font-weight: bold;
+    
+  }
+  .contactus h6{
+    font-weight: bold;
+    font-size: 18px;
+
+  }
+  
+  .containerfooter {
+    padding: 20px;
+    margin-left: 12px;
+  }
+  
+  .email-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  #email {
+    width: 100%;
+    font-family: 'Lato', sans-serif;
+    border: none;
+    border-bottom: 2px solid #ffffff;
+    border-radius: 0;
+     font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    outline: none;
+  }
+  
+  #email::placeholder {
+    color: #000000;
+    font-weight: 400;
+  }
+  
+  .email-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: -30px;
+    padding-bottom: 3px;
+  }
+  
+  .socials {
+    display: flex; 
+    gap: 10px; 
+    justify-content: center; 
+    margin-top: 10px;
+  }
+  
+  .socials-icon {
+    width: 30px; 
+    height: 30px;
+    cursor: pointer; 
+    object-fit: contain;
+    display: block; 
+  }
+
+  @media (min-width: 992px) {
+  .navbar-brand img {
+    max-height: 80px;
+  }
+}
+
+
+@media (max-width: 991px) {
+  #prods {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 10px; 
+  }
+  .our-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  #prods {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 20px; 
+  }
+  #prods img {
+    max-width: 200px;
+  }
+  .our-title {
+    margin-top: 15px;
+    font-size: 2rem;
+  }
+  .product-name {
+    font-size: 1.2rem;
+  }
+}
+
+  @media (max-width: 992px) {
+  .page-footer {
+    text-align: center;
+  }
+  #footerlinks,
+  .footermiddle,
+  .contactus {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 576px) {
+  #email {
+    width: 100%;
+  }
+  .email-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .email-icon {
+    margin-left: 0;
+  }
+}
+  input::-webkit-outer-spin-button,
+  input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+  }

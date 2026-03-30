@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Jaro:opsz@6..72&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+
+body {
+
+  padding: 0;
+  margin: 0;
+  background: #f8f4e3;
+}
+  
+  
+
+.navbar {
+  background: #012169;
+  font-size: 20px;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand img {
+  max-height: 80px;
+  margin: 0 0 2px;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand img {
+    max-height: 70px;
+  }
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #F0BA22 !important;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none; 
+}
+
+.navbar-collapse {
+  justify-content: flex-end; 
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0; 
+}
+
+.navbar-nav .nav-link {
+  margin: 0;
+  padding: 0.5rem 0; 
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    flex-direction: row; 
+    gap: 25px; 
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0;   
+    padding: 0;  
+  }
+}
+
+.imageheader img {
+  width: 100%;
+  height: auto;
+  max-height: 815px; 
+  object-fit: cover; 
+  display: block;
+}
+
+#companyname {
+    letter-spacing: 4px;
+}
+
+.header {
+    background-image: url('AboutUs.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'EB Garamond', serif;
+    font-weight: bold; 
+    color: white;
+    text-align: center;  
+}
+
+.header::before {
+    content: ''; 
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1; 
+}
+
+.header * { 
+    position: relative; 
+    z-index: 2;
+}
+
+.banner-title {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    z-index: 2;
+    text-align: center;  
+    padding: 0 20px;
+}
+
+
+.section_1, .section_2, .section_3 {
+    max-width: 1300px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 1rem;
+    font-size: larger;
+    line-height: 1.6;
+    text-align: center;  
+} 
+
+.section_1 h1, .section_2 h1, .section_3 h1 {
+    text-align: center;  
+    font-size: 45px;
+}
+
+
+.firstpart {
+  background-color: #3B7A57;
+  color: #F8F4E3;
+  height: 818px;   
+  display: flex;             
+  justify-content: center;    
+  align-items: center;        
+  text-align: center;         
+  padding: 2rem;     
+  font-size: 23px;        
+}
+
+.secondpart {
+  background-color: #EAD8B1;
+  color: black;
+  height: 818px;   
+  display: flex;              
+  justify-content: center;    
+  align-items: center;       
+  text-align: justify;        
+  padding: 2rem;    
+}
+
+.thirdpart {
+  background-color: #F0BA22;
+  color: black;
+  height: 818px;   
+  display: flex;              
+  justify-content: center;   
+  align-items: center;        
+  text-align: center;         
+  padding: 2rem;    
+  font-size: 23px;
+}
+
+.firstpart, .secondpart, .thirdpart h1 {
+  font-family: "Libre Baskerville", serif;
+}
+
+.firstpart, .secondpart, .thirdpart p {
+  font-family: "Merriweather", serif;
+}
+
+
+.row_1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 9rem;
+    flex-wrap: wrap;
+    font-size: large;
+    line-height: 1.6;
+    text-align: center;  
+}
+
+.column {
+    flex: 1;
+    min-width: 150px;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+
+
+  .page-footer {
+     background: #012169;
+    padding: 20px;
+    font-family: "Libre Baskerville", serif;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: white;
+    font-weight: bold;
+    clear: both;
+    position: relative;
+    font-size: 15px;
+  }
+  
+  .footer-copyright {
+    color: white;
+    text-align: center;
+    width: 100%;
+    
+    font-weight: bold;
+  }
+  
+  
+  
+  #footerlinks a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 1000px;
+    
+  }
+
+  #footerlinks h6 {
+  margin-bottom: 20px;  
+}
+
+  
+  #footerlinks a:hover {
+    color: #F0BA22;
+    font-weight: bold;
+  }
+  
+  .footermiddle {
+    text-align: center;
+  
+  }
+  
+  .footermiddle h6 {
+    margin: 5px 0;
+    font-size: 18px;
+
+  }
+  
+  
+  .contactus {
+    text-align: center;
+    padding-left: 20px; 
+    margin-right: auto; 
+    font-weight: bold;
+    
+  }
+  .footermiddle h6{
+    font-weight: bold;
+    
+  }
+  .contactus h6{
+    font-weight: bold;
+    font-size: 18px;
+
+  }
+  
+  .containerfooter {
+    padding: 20px;
+    margin-left: 12px;
+  }
+  
+  @media (max-width: 768px) {
+  
+    .footer-copyright {
+        font-size: 14px;
+    }
+  }
+  
+  .email-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  #email {
+    width: 100%;
+    background-color: #fafafa;
+    font-family: 'Lato', sans-serif;
+    border: none;
+    border-bottom: 2px solid #6B4D1E;
+    border-radius: 0;
+    color: #6B4D1E;
+    font-weight: bold;
+    outline: none;
+  }
+  
+  #email::placeholder {
+    color: #6B4D1E;
+    
+    font-weight: bold;
+  }
+  
+  .email-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: -30px;
+    padding-bottom: 3px;
+  }
+  
+  .socials {
+    display: flex; 
+    gap: 10px; 
+    justify-content: center; 
+    margin-top: 10px;
+  }
+  
+  .socials-icon {
+    width: 30px; 
+    height: 30px;
+    cursor: pointer; 
+    object-fit: contain;
+    display: block; 
+  }
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
